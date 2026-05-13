@@ -43,7 +43,7 @@
     "@vanilla-extract/dynamic": "^2.1.1",
     "@vanilla-extract/recipes": "^0.5.2",
     "auto-launch": "^5.0.6",
-    "axios": "^1.7.7",
+    "axios": "^1.15.2",
     "better-sqlite3": "^11.3.0",
     "check-disk-space": "^3.4.0",
     "classnames": "^2.5.1",
